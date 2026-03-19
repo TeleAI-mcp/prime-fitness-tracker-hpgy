@@ -1,2 +1,3 @@
-# prime-fitness-tracker-hpgy
-Automated issue comment bot repository
+# Prime Fitness Tracker Hpgy
+
+Automated issue comment bot repository.
